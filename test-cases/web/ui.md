@@ -36,7 +36,7 @@
 
 \### WEB-UI-02: Page layout and prices match the standard user
 
-\- \*\*Priority:\*\* Low
+\- \*\*Priority:\*\* Medium
 
 \- \*\*Type:\*\* UI
 
@@ -46,5 +46,17 @@
 
 &#x20; 1. Log in as `visual\_user`
 
-&#x20; 2. Compare the Products page with the page
+&#x20; 2. Compare the Products page with the page of `standard\_user` (images, prices, alignment)
+
+&#x20; 3. Refresh the page and check the prices again
+
+&#x20; 4. Add a product to the cart and open the cart page
+
+\- \*\*Expected result:\*\* Images, prices and layout are the same as for `standard\_user`, prices do not change after a refresh, and the "Checkout" button is below the cart items
+
+\- \*\*Actual result:\*\* "Sauce Labs Backpack" shows a dog photo. Prices differ from `standard\_user` and change after every page refresh. One "Add to cart" button is outside its card and two titles are shifted. On the cart page the "Checkout" button is in the top right corner
+
+\- \*\*Status:\*\* Failed (BUG-001, BUG-002, BUG-003, BUG-005, BUG-008)
+
+\- \*\*Automation:\*\* Planned for prices, manual for visual layout
 

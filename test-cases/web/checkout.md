@@ -4,7 +4,7 @@
 
 \*\*Application:\*\* https://www.saucedemo.com
 
-\*\*Preconditions for all cases:\*\* User is logged in as `standard\_user`, "Sauce Labs Backpack" is in the cart, and the user is on the cart page
+\*\*Preconditions (unless stated otherwise):\*\* User is logged in as `standard\_user`, "Sauce Labs Backpack" is in the cart, and the user is on the cart page
 
 
 
@@ -26,7 +26,7 @@
 
 &#x20; 4. Check the order overview and click "Finish"
 
-\- \*\*Expected result:\*\* The overview shows "Sauce Labs Backpack" and the total price. After "Finish", the page "Checkout: Complete!" is displayed with the message "Thank you for your order!". The cart is empty
+\- \*\*Expected result:\*\* The overview shows "Sauce Labs Backpack", item total $29.99, tax $2.40 and total $32.39. After "Finish", the page "Checkout: Complete!" is displayed with the message "Thank you for your order!". The cart is empty
 
 \- \*\*Automation:\*\* Planned
 
@@ -69,6 +69,40 @@
 &#x20; 2. Double-click "Finish" quickly
 
 \- \*\*Expected result:\*\* Only one order confirmation page is displayed. The order is not placed twice and the cart is empty
+
+\- \*\*Actual result:\*\* Only one request was sent (verified in the browser DevTools Network tab) and one order confirmation page was displayed
+
+\- \*\*Status:\*\* Passed
+
+\- \*\*Automation:\*\* Planned
+
+
+
+\### WEB-CHECKOUT-04: Last name can be entered in the checkout form
+
+\- \*\*Priority:\*\* High
+
+\- \*\*Type:\*\* Functional
+
+\- \*\*Preconditions:\*\* User is logged in as `problem\_user`, "Sauce Labs Backpack" is in the cart, and the user is on the cart page
+
+\- \*\*Test data:\*\* First name `Giorgi`, last name `Test`, postal code `0100`
+
+\- \*\*Steps:\*\*
+
+&#x20; 1. Click "Checkout"
+
+&#x20; 2. Enter the first name
+
+&#x20; 3. Click the "Last Name" field and enter the last name
+
+&#x20; 4. Enter the postal code and click "Continue"
+
+\- \*\*Expected result:\*\* The last name is entered in the "Last Name" field and the user proceeds to "Checkout: Overview"
+
+\- \*\*Actual result:\*\* The text typed in "Last Name" is written into the "First Name" field. "Last Name" stays empty and the error "Error: Last Name is required" is displayed. The order cannot be completed
+
+\- \*\*Status:\*\* Failed (BUG-007)
 
 \- \*\*Automation:\*\* Planned
 
