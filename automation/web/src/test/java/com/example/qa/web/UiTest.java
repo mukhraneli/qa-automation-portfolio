@@ -70,7 +70,6 @@ class UiTest extends BaseTest {
     }
 
     // Test case: WEB-UI-03
-    // WEB-UI-03 is not described in test-cases/web/ui.md; the expected result comes from BUG-004.
     @Test
     @Disabled("Known bug BUG-004: Products page loads about 5 seconds for performance_glitch_user")
     void performanceGlitchUserSeesProductsPageWithinThreeSeconds() {
