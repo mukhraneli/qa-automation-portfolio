@@ -1,6 +1,6 @@
 # QA Automation Portfolio
 
-Manual test cases, bug reports and Java test automation for a web app and a mobile app. The web part is in this repository; the mobile part is being added.
+Manual test cases, bug reports and Java test automation for a web app and a mobile app. Both parts are in this repository.
 
 I have 6 years of experience in manual QA and I am building my automation skills. This repository shows the full flow: test design, automation and bug reporting. I built the automation with the help of an AI assistant (Claude Code) while learning Java, Selenium and Appium, and I review and run all the code myself.
 
@@ -16,7 +16,7 @@ Public demo apps that contain intentionally seeded defects:
 | Area | Test cases | Automation |
 |---|---|---|
 | Web | 16 | Selenium + Java: 18 tests, 12 passing, 6 disabled because of known bugs |
-| Mobile | 16 (11 passed, 5 failed) | Appium + Java (first tests written, being moved into this repo) |
+| Mobile | 16 (11 passed, 5 failed) | Appium + Java: 16 tests, 11 passing, 5 disabled because of known bugs |
 
 Web test cases by area:
 
@@ -28,11 +28,25 @@ Web test cases by area:
 | [Checkout](test-cases/web/checkout.md) | 4 | 4 (1 disabled) |
 | [UI](test-cases/web/ui.md) | 3 | 5 (all disabled) |
 
+Mobile test cases by area:
+
+| Area | Test cases | Automated tests |
+|---|---|---|
+| [Login](test-cases/mobile/login.md) | 3 | 3 (1 disabled) |
+| [Catalog](test-cases/mobile/catalog.md) | 4 | 4 (1 disabled) |
+| [Cart](test-cases/mobile/cart.md) | 5 | 5 (1 disabled) |
+| [Checkout](test-cases/mobile/checkout.md) | 4 | 4 (2 disabled) |
+
 ## Repository structure
 
 ```text
 qa-automation-portfolio/
 ├── test-cases/
+│   ├── mobile/
+│   │   ├── cart.md
+│   │   ├── catalog.md
+│   │   ├── checkout.md
+│   │   └── login.md
 │   └── web/
 │       ├── cart.md
 │       ├── checkout.md
@@ -40,10 +54,26 @@ qa-automation-portfolio/
 │       ├── products.md
 │       └── ui.md
 ├── bug-reports/
-│   ├── BUG-001.md ... BUG-008.md
+│   ├── BUG-001.md ... BUG-013.md
 │   ├── TEMPLATE.md
 │   └── screenshots/
 └── automation/
+    ├── mobile/
+    │   ├── pom.xml
+    │   └── src/test/java/com/example/qa/mobile/
+    │       ├── BaseTest.java
+    │       ├── CartTest.java
+    │       ├── CatalogTest.java
+    │       ├── CheckoutTest.java
+    │       ├── LoginTest.java
+    │       └── pages/
+    │           ├── BasePage.java
+    │           ├── CartPage.java
+    │           ├── CheckoutPage.java
+    │           ├── LoginPage.java
+    │           ├── MenuPage.java
+    │           ├── ProductPage.java
+    │           └── ProductsPage.java
     └── web/
         ├── pom.xml
         └── src/test/java/com/example/qa/web/
@@ -88,7 +118,7 @@ Example: `WEB-CHECKOUT-04` → [BUG-007](bug-reports/BUG-007.md) → `CheckoutTe
 ## Tech stack
 
 - **Web:** Java 17, Maven, Selenium 4, JUnit 5, Page Object pattern, Chrome
-- **Mobile:** Appium, Android emulator
+- **Mobile:** Java 17, Maven, Appium (java-client 11.1.0), JUnit 5, Page Object pattern, Android emulator
 
 ## How to run the web tests
 
@@ -105,6 +135,15 @@ To watch the browser step by step (slow motion, PowerShell):
 mvn test "-DslowMo=500"
 ```
 
+## How to run the mobile tests
+
+Prerequisites: JDK 17, Maven, an Appium server with the UiAutomator2 driver on `http://127.0.0.1:4723`, a running Android emulator with the ID `emulator-5554` and "My Demo App" 2.3.0 installed on it. The app data is cleared before every test.
+
+```bash
+cd automation/mobile
+mvn test
+```
+
 ## Notes
 
 - Tests that reproduce a known bug assert the correct behaviour and are marked `@Disabled` with the bug ID, so the build stays green but the defects stay documented.
@@ -113,5 +152,4 @@ mvn test "-DslowMo=500"
 
 ## Roadmap
 
-- Mobile test cases and Appium tests in this repo
 - Run the web tests in CI (GitHub Actions)

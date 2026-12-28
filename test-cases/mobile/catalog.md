@@ -19,7 +19,7 @@
 - **Expected result:** By default products are sorted by name from A to Z. After step 3 they are sorted from Z to A and the sort icon shows the descending order. No product is missing or duplicated
 - **Actual result:** Both orders were correct across all 24 products. The sort icon changed accordingly
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CatalogTest.productsCanBeSortedByName)
 
 ### MOB-CATALOG-02: Sort products by price
 - **Priority:** Medium
@@ -34,7 +34,7 @@
 - **Expected result:** Ascending order goes from $7.99 to $49.99, descending order from $49.99 to $7.99
 - **Actual result:** Ascending order was $7.99, $9.99, $15.99, $29.99, $49.99. Descending order was the reverse
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CatalogTest.productsCanBeSortedByPrice)
 
 ### MOB-CATALOG-03: Open product details
 - **Priority:** High
@@ -49,7 +49,7 @@
 - **Expected result:** Each product opens its details page with name, image, price, rating, color options, quantity selector, "Add to cart" button and "Product Highlights"
 - **Actual result:** "Sauce Labs Backpack" opened with all the elements and price $29.99. Tapping "Sauce Labs Backpack (green)" crashed the app with `java.lang.NullPointerException` in `ProductCatalogFragment.java:156`
 - **Status:** Failed - BUG-010
-- **Automation:** Planned
+- **Automation:** Disabled, known bug BUG-010 (CatalogTest.productDetailsCanBeOpened)
 
 ### MOB-CATALOG-04: Select color and quantity and add to cart
 - **Priority:** High
@@ -66,4 +66,4 @@
 - **Expected result:** At quantity 0 the "Add to cart" button is disabled. The selected color is marked. The cart badge shows "2". The cart lists the backpack with color blue, quantity 2 and total $59.98
 - **Actual result:** As expected. The product image stayed black after blue was selected, both on the details page and in the cart
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CatalogTest.selectedColorAndQuantityAreAddedToCart)

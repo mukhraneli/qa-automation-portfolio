@@ -24,7 +24,7 @@
 - **Expected result:** The review shows the backpack, the entered address and card, delivery $5.99 and total $35.98. "Checkout Complete" with "Thank you for your order" is displayed. The cart is empty
 - **Actual result:** As expected. The cart badge still showed "1" on the "Checkout Complete" screen and disappeared after "Continue Shopping"
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CheckoutTest.validDataCompletesOrder)
 
 ### MOB-CHECKOUT-02: Checkout with empty required fields
 - **Priority:** High
@@ -39,7 +39,7 @@
 - **Expected result:** On each form the user stays on the same page and the empty required fields are marked with an error. The error messages are readable and not cut off
 - **Actual result:** Both forms blocked the user and marked the required fields. The zip code and country messages were cut off ("Please provide your zip", "Please provide your"). "Card Number" was marked but had no error text
 - **Status:** Failed - BUG-013
-- **Automation:** Planned
+- **Automation:** Disabled, known bug BUG-013 (CheckoutTest.emptyRequiredFieldsShowReadableErrors)
 
 ### MOB-CHECKOUT-03: Double-tap on "Place Order" creates only one order
 - **Priority:** High
@@ -52,7 +52,7 @@
 - **Expected result:** Only one order confirmation is displayed
 - **Actual result:** One "Checkout Complete" screen was displayed. The number of orders cannot be verified from the UI
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CheckoutTest.doubleTapOnPlaceOrderShowsOneConfirmation)
 
 ### MOB-CHECKOUT-04: Back from "Checkout Complete" does not allow placing the order again
 - **Priority:** High
@@ -67,4 +67,4 @@
 - **Expected result:** Back does not return to an order that can be placed again
 - **Actual result:** Back returned to "Review your order" with "Place Order" active, and tapping it displayed "Checkout Complete" a second time. The number of orders cannot be verified from the UI
 - **Status:** Failed - BUG-011
-- **Automation:** Planned
+- **Automation:** Disabled, known bug BUG-011 (CheckoutTest.backFromCompleteDoesNotAllowPlacingOrderAgain)

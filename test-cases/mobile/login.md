@@ -18,7 +18,7 @@
 - **Expected result:** The Products page is displayed and the menu shows "Log Out"
 - **Actual result:** As expected
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (LoginTest.validCredentialsLogIn)
 
 ### MOB-LOGIN-02: Log in with invalid credentials
 - **Priority:** High
@@ -31,7 +31,7 @@
 - **Expected result:** In both cases the user stays on the Login page and an error message says the credentials do not match
 - **Actual result:** In both cases the user was logged in and the Products page was displayed. After (a) the menu showed "Log Out"
 - **Status:** Failed - BUG-009
-- **Automation:** Planned
+- **Automation:** Disabled, known bug BUG-009 (LoginTest.invalidCredentialsAreRejected)
 
 ### MOB-LOGIN-03: Log in with a locked out user
 - **Priority:** High
@@ -44,4 +44,4 @@
 - **Expected result:** User stays on the Login page. Error message is displayed: "Sorry this user has been locked out."
 - **Actual result:** As expected. The "Username" field was filled with the whole list label, including "(locked out)"
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (LoginTest.lockedOutUserSeesError)

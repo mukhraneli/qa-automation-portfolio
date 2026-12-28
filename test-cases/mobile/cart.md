@@ -18,7 +18,7 @@
 - **Expected result:** The cart badge shows "1". The cart lists only "Sauce Labs Backpack" with color black, quantity 1 and total $29.99
 - **Actual result:** As expected
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CartTest.addedProductIsShownInCart)
 
 ### MOB-CART-02: Remove a product from the cart
 - **Priority:** High
@@ -30,7 +30,7 @@
 - **Expected result:** The product disappears from the cart. The cart badge is no longer displayed. The "No Items" message and the "Go Shopping" button are displayed
 - **Actual result:** As expected, but the screen updated only about 3 to 5 seconds after the tap
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CartTest.removedProductDisappearsFromCart)
 
 ### MOB-CART-03: Change quantity with plus and minus
 - **Priority:** High
@@ -44,7 +44,7 @@
 - **Expected result:** After step 1 the quantity is 3, the badge shows "3" and the total is $89.97. After step 2 the quantity is 1, the badge shows "1" and the total is $29.99. After step 3 the product is removed and the empty cart is displayed
 - **Actual result:** As expected
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CartTest.quantityCanBeChangedWithPlusAndMinus)
 
 ### MOB-CART-04: Item count uses correct grammar for one item
 - **Priority:** Low
@@ -58,7 +58,7 @@
 - **Expected result:** The text is "1 Item"
 - **Actual result:** The text is "1 Items"
 - **Status:** Failed - BUG-012
-- **Automation:** Planned
+- **Automation:** Disabled, known bug BUG-012 (CartTest.oneItemIsWrittenInSingular)
 
 ### MOB-CART-05: Many items, scrolling and totals
 - **Priority:** Medium
@@ -72,4 +72,4 @@
 - **Expected result:** The badge shows "3". All 3 products are listed and can be reached by scrolling. The total shows "3 Items" and $89.97. "Proceed To Checkout" stays visible while scrolling
 - **Actual result:** As expected. The orange and red backpacks were listed with color gray although no color was chosen
 - **Status:** Passed
-- **Automation:** Planned
+- **Automation:** Automated (CartTest.manyItemsCanBeScrolledAndAreTotalled)
