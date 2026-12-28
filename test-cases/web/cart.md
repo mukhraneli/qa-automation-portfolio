@@ -24,7 +24,7 @@
 
 \- \*\*Expected result:\*\* The button changes to "Remove". The cart badge shows "1". The cart page lists only "Sauce Labs Backpack" with quantity 1
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (CartTest.addedProductIsListedInCart)
 
 
 
@@ -44,7 +44,7 @@
 
 \- \*\*Expected result:\*\* The product disappears from the cart. The cart badge is no longer displayed
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (CartTest.removedProductDisappearsFromCart)
 
 
 
@@ -66,5 +66,5 @@
 
 \- \*\*Expected result:\*\* The cart badge shows "6". All 6 products are listed. The "Checkout" button is reachable by scrolling and is clickable
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (CartTest.allProductsAreListedAndCheckoutIsReachable)
 

@@ -24,7 +24,7 @@
 
 \- \*\*Expected result:\*\* Products are ordered by price ascending. First product is "Sauce Labs Onesie" ($7.99), last is "Sauce Labs Fleece Jacket" ($49.99)
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (ProductsTest.sortByPriceLowToHighOrdersProductsByPrice)
 
 
 
@@ -44,7 +44,7 @@
 
 \- \*\*Expected result:\*\* Products are ordered by name in reverse alphabetical order. First product is "Test.allTheThings() T-Shirt (Red)", last is "Sauce Labs Backpack"
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (ProductsTest.sortByNameZToAOrdersProductsInReverseAlphabeticalOrder)
 
 
 
@@ -62,5 +62,5 @@
 
 \- \*\*Expected result:\*\* Product details page opens with the name, description, price ($29.99) and the "Add to cart" button
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (ProductsTest.clickingProductNameOpensProductDetails)
 

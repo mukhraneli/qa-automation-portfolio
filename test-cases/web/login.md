@@ -28,7 +28,7 @@
 
 \- \*\*Expected result:\*\* Products page is displayed with the title "Products"
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (LoginTest.validLoginOpensProductsPage)
 
 
 
@@ -52,7 +52,7 @@
 
 \- \*\*Expected result:\*\* User stays on the login page. Error message is displayed: "Epic sadface: Username and password do not match any user in this service"
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (LoginTest.wrongPasswordShowsError)
 
 
 
@@ -76,5 +76,5 @@
 
 \- \*\*Expected result:\*\* User stays on the login page. Error message is displayed: "Epic sadface: Sorry, this user has been locked out."
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (LoginTest.lockedOutUserShowsError)
 

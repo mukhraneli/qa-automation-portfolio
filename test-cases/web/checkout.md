@@ -28,7 +28,7 @@
 
 \- \*\*Expected result:\*\* The overview shows "Sauce Labs Backpack", item total $29.99, tax $2.40 and total $32.39. After "Finish", the page "Checkout: Complete!" is displayed with the message "Thank you for your order!". The cart is empty
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (CheckoutTest.validInformationCompletesOrder)
 
 
 
@@ -50,7 +50,7 @@
 
 \- \*\*Expected result:\*\* User stays on the "Checkout: Your Information" page. Error message is displayed: "Error: First Name is required"
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (CheckoutTest.emptyFirstNameShowsError)
 
 
 
@@ -68,13 +68,13 @@
 
 &#x20; 2. Double-click "Finish" quickly
 
-\- \*\*Expected result:\*\* Only one order confirmation page is displayed. The order is not placed twice and the cart is empty
+\- \*\*Expected result:\*\* Only one order confirmation page is displayed and the cart is empty
 
-\- \*\*Actual result:\*\* Only one request was sent (verified in the browser DevTools Network tab) and one order confirmation page was displayed
+\- \*\*Actual result:\*\* One order confirmation page was displayed and the cart was empty. The application processes the order in the browser and sends no order request to a server, so the number of orders cannot be verified at network level
 
 \- \*\*Status:\*\* Passed
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Automated (CheckoutTest.doubleClickOnFinishShowsOneConfirmation)
 
 
 
@@ -104,5 +104,5 @@
 
 \- \*\*Status:\*\* Failed (BUG-007)
 
-\- \*\*Automation:\*\* Planned
+\- \*\*Automation:\*\* Disabled, known bug BUG-007 (CheckoutTest.problemUserCanEnterLastName)
 
