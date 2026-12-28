@@ -149,6 +149,8 @@ mvn test
 - Tests that reproduce a known bug assert the correct behaviour and are marked `@Disabled` with the bug ID, so the build stays green but the defects stay documented.
 - Visual layout checks are manual only (this covers BUG-003 and BUG-005).
 - Demo credentials are the public ones published on saucedemo.com.
+- `MOB-CHECKOUT-03` confirms one confirmation screen, not one order, because the app doesn't show the order count.
+- `MOB-CHECKOUT-02` detects cut-off error text only by its content, not visually.
 
 ## Roadmap
 
