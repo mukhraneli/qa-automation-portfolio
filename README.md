@@ -31,7 +31,7 @@ Web test cases by area:
 ## Repository structure
 
 ```text
-qa-portfolio/
+qa-automation-portfolio/
 ├── test-cases/
 │   └── web/
 │       ├── cart.md

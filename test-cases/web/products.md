@@ -1,6 +1,7 @@
 # Web: Products test cases
 
 **Application:** https://www.saucedemo.com
+
 **Preconditions for all cases:** User is logged in as `standard_user` and is on the Products page
 
 ### WEB-PROD-01: Sort products by price (low to high)

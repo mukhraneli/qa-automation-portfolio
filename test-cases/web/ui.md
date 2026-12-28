@@ -1,6 +1,7 @@
 # Web: UI test cases
 
 **Application:** https://www.saucedemo.com
+
 **Note:** These cases use the special demo users that the application provides (the demo app contains intentionally seeded defects). Password for all users: `secret_sauce`
 
 ### WEB-UI-01: Every product shows its own image

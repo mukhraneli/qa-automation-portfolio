@@ -1,6 +1,7 @@
 # Web: Cart test cases
 
 **Application:** https://www.saucedemo.com
+
 **Preconditions for all cases:** User is logged in as `standard_user` and is on the Products page
 
 ### WEB-CART-01: Add one product to the cart

@@ -1,6 +1,7 @@
 # Web: Login test cases
 
 **Application:** https://www.saucedemo.com
+
 **Test data:** `standard_user`, `locked_out_user` / password `secret_sauce`
 
 ### WEB-LOGIN-01: Login with valid credentials

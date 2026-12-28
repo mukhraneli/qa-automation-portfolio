@@ -1,6 +1,7 @@
 # Web: Checkout test cases
 
 **Application:** https://www.saucedemo.com
+
 **Preconditions (unless stated otherwise):** User is logged in as `standard_user`, "Sauce Labs Backpack" is in the cart, and the user is on the cart page
 
 ### WEB-CHECKOUT-01: Complete an order successfully
