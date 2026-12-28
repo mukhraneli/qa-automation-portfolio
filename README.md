@@ -16,7 +16,7 @@ Public demo apps that contain intentionally seeded defects:
 | Area | Test cases | Automation |
 |---|---|---|
 | Web | 16 | Selenium + Java: 18 tests, 12 passing, 6 disabled because of known bugs |
-| Mobile | In progress | Appium + Java (first tests written, being moved into this repo) |
+| Mobile | 16 (11 passed, 5 failed) | Appium + Java (first tests written, being moved into this repo) |
 
 Web test cases by area:
 
@@ -79,6 +79,11 @@ Example: `WEB-CHECKOUT-04` → [BUG-007](bug-reports/BUG-007.md) → `CheckoutTe
 | [BUG-006](bug-reports/BUG-006.md) | All products show the same dog photo | High | `problem_user` / Products |
 | [BUG-007](bug-reports/BUG-007.md) | Last name is entered into the First Name field, order cannot be completed | High | `problem_user` / Checkout |
 | [BUG-008](bug-reports/BUG-008.md) | Product prices change after every page refresh | High | `visual_user` / Products |
+| [BUG-009](bug-reports/BUG-009.md) | User is logged in with invalid credentials | High | Android / Login |
+| [BUG-010](bug-reports/BUG-010.md) | App crashes when "Sauce Labs Backpack (green)" is opened | High | Android / Catalog |
+| [BUG-011](bug-reports/BUG-011.md) | Order can be placed again after Back on "Checkout Complete" | Medium | Android / Checkout |
+| [BUG-012](bug-reports/BUG-012.md) | "1 Items" instead of "1 Item" in cart and order review | Low | Android / Cart |
+| [BUG-013](bug-reports/BUG-013.md) | Zip code and country error messages are cut off | Low | Android / Checkout |
 
 ## Tech stack
 
